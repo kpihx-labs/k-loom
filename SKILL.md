@@ -114,7 +114,7 @@ Every OTHER hook type (`pre-commit`, `commit-msg`, `pre-push`, …) is covered b
 | Per-repo `.loomignore` | this skill | Optional extra filter at a git repo's root (committed artifacts, tracked `.env` not yet untracked). Applied on top of everything. |
 | Loom defaults | built-in | Already skip `node_modules`, `.venv`, `venv`, `dist`, `build`, `target`, `__pycache__`, … |
 
-**Caveats:** TRACKED files bypass ignores (`git ls-files -c`) — untrack at source. Incremental sync does NOT re-filter — secrets indexed before the rules existed persist: delete the project DB (`~/.loom/projects/<name>.db*`) then `loom analyze .` (cache fully regenerable). Full original policy text (pre-condensation): `references/log.md` (2026-08-24).
+**Caveats:** TRACKED files bypass ignores (`git ls-files -c`) — untrack at source. Incremental sync does NOT re-filter — secrets indexed before the rules existed persist: delete the project DB (`~/.loom/projects/<name>.db*`) then `loom analyze .` (cache fully regenerable).
 
 ## `.loom` Hygiene
 
