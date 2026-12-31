@@ -19,8 +19,8 @@ metadata:
 
 ```bash
 uv tool install loom-tool                     # one time → `loom` in PATH
-cd ~/Labs/KpihX-Labs/Proxies/tg-proxy && loom analyze .    # build index (~10-60s)
-cd ~/Labs/KpihX-Labs/Proxies/tg-proxy && loom install      # git post-commit hook → auto-sync on commit
+cd ~/Labs/<workspace>/proxies/<project> && loom analyze .    # build index (~10-60s)
+cd ~/Labs/<workspace>/proxies/<project> && loom install      # git post-commit hook → auto-sync on commit
 ```
 
 The git hook runs `loom sync --old-sha HEAD~1 --new-sha HEAD` after every commit (~2-5s, incremental).
